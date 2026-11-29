@@ -27,6 +27,12 @@ VALUES (
     ST_GeomFromText('POLYGON((0 0, 10 0, 10 10, 0 10, 0 0))', 2180)
 );
 
+INSERT INTO test_parcels (parcel_name, geom)
+VALUES (
+    'overlapping_parcel',
+    ST_GeomFromText('POLYGON((5 5, 15 5, 15 15, 5 15, 5 5))', 2180)
+);
+
 
 SELECT parcel_id, parcel_name, ST_IsValid(geom), ST_IsValidReason(geom)ST_GeomFromText('POLYGON((0 40, 10 40, 10 50, 0 50, 0 40), (5 45, 15 45, 15 55, 5 55, 5 45))', 2180)
 FROM test_parcels;

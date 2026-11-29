@@ -56,3 +56,12 @@ VALUES (
     'warning',
     NULL
 );
+
+--Third control insert
+INSERT INTO qa_rules (rule_name, description, severity, target_layer)
+VALUES (
+	'overlap_checker',
+	'Rule checking for overlapping geometries within the same layer',
+	'warning',
+	NULL
+);
