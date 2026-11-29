@@ -1,8 +1,7 @@
 from db import get_connection, get_rule_id, start_run, finish_run
 
-def run_overlap_check():
-    conn = get_connection()
-    cur = conn.cursor()
+
+def run_overlap_check(cur, conn):
 
     run_id = start_run(cur, 'test_parcels', 'manual')
     conn.commit()
@@ -35,11 +34,13 @@ def run_overlap_check():
     finish_run(cur, run_id)
     conn.commit()
 
-    cur.close()
-    conn.close()
-
     print(f"Run {run_id} finished. Found {len(overlapping_pairs)} overlapping pairs "
           f"({len(overlapping_pairs) * 2} result rows).")
 
+
 if __name__ == "__main__":
-    run_overlap_check()
+    _conn = get_connection()
+    _cur = _conn.cursor()
+    run_overlap_check(_cur, _conn)
+    _cur.close()
+    _conn.close()

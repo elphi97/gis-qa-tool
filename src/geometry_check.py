@@ -1,9 +1,7 @@
 from db import get_connection, get_rule_id, start_run, finish_run
 
 
-def run_geometry_check():
-    conn = get_connection()
-    cur = conn.cursor()
+def run_geometry_check(cur, conn):
 
     run_id = start_run(cur, 'test_parcels', 'manual')
     conn.commit()
@@ -27,11 +25,12 @@ def run_geometry_check():
     finish_run(cur, run_id)
     conn.commit()
 
-    cur.close()
-    conn.close()
-
     print(f"Run {run_id} finished. Found {len(invalid_rows)} invalid geometries.")
 
 
 if __name__ == "__main__":
-    run_geometry_check()
+    _conn = get_connection()
+    _cur = _conn.cursor()
+    run_geometry_check(_cur, _conn)
+    _cur.close()
+    _conn.close()
