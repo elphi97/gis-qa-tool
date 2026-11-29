@@ -1,0 +1,21 @@
+result_id,run_id,rule_name,severity,feature_id,detail,created_at
+1,1,incorrect_geometry_checker,error,2,Self-intersection[5 25],2026-11-17 22:21:51.065981
+2,1,incorrect_geometry_checker,error,3,Self-intersection[5 50],2026-11-17 22:21:51.065981
+4,4,duplicate_geometry_checker,warning,1,Duplicate of parcel_id 4,2026-11-18 19:11:54.438760
+5,4,duplicate_geometry_checker,warning,4,Duplicate of parcel_id 1,2026-11-18 19:11:54.438760
+6,6,duplicate_geometry_checker,warning,2,Self-intersection[5 25],2026-11-27 16:00:32.818281
+7,6,duplicate_geometry_checker,warning,3,Self-intersection[5 50],2026-11-27 16:00:32.818281
+8,7,duplicate_geometry_checker,warning,1,Duplicate of parcel_id 4,2026-11-27 16:01:00.240511
+9,7,duplicate_geometry_checker,warning,4,Duplicate of parcel_id 1,2026-11-27 16:01:00.240511
+10,8,overlap_checker,warning,1,Overlaps with parcel_id 5,2026-11-29 17:51:53.376672
+12,8,overlap_checker,warning,4,Overlaps with parcel_id 5,2026-11-29 17:51:53.376672
+11,8,overlap_checker,warning,5,Overlaps with parcel_id 1,2026-11-29 17:51:53.376672
+13,8,overlap_checker,warning,5,Overlaps with parcel_id 4,2026-11-29 17:51:53.376672
+14,9,duplicate_geometry_checker,warning,2,Self-intersection[5 25],2026-11-29 21:09:08.417922
+15,9,duplicate_geometry_checker,warning,3,Self-intersection[5 50],2026-11-29 21:09:08.417922
+16,10,duplicate_geometry_checker,warning,1,Duplicate of parcel_id 4,2026-11-29 21:09:08.805890
+17,10,duplicate_geometry_checker,warning,4,Duplicate of parcel_id 1,2026-11-29 21:09:08.805890
+18,11,overlap_checker,warning,1,Overlaps with parcel_id 5,2026-11-29 21:09:08.809300
+20,11,overlap_checker,warning,4,Overlaps with parcel_id 5,2026-11-29 21:09:08.809300
+19,11,overlap_checker,warning,5,Overlaps with parcel_id 1,2026-11-29 21:09:08.809300
+21,11,overlap_checker,warning,5,Overlaps with parcel_id 4,2026-11-29 21:09:08.809300
