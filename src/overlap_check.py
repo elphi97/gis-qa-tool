@@ -36,7 +36,7 @@ def run_overlap_check(cur, conn):
 
     print(f"Run {run_id} finished. Found {len(overlapping_pairs)} overlapping pairs "
           f"({len(overlapping_pairs) * 2} result rows).")
-
+    return run_id
 
 if __name__ == "__main__":
     _conn = get_connection()

@@ -26,6 +26,7 @@ def run_geometry_check(cur, conn):
     conn.commit()
 
     print(f"Run {run_id} finished. Found {len(invalid_rows)} invalid geometries.")
+    return run_id
 
 
 if __name__ == "__main__":

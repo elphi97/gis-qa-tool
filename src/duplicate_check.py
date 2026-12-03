@@ -36,7 +36,7 @@ def run_duplicate_check(cur, conn):
 
     print(f"Run {run_id} finished. Found {len(duplicate_pairs)} duplicate pairs "
           f"({len(duplicate_pairs) * 2} result rows).")
-
+    return run_id
 
 if __name__ == "__main__":
     _conn = get_connection()
