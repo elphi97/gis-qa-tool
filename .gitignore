@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .env
 .vscode/
+arcpy_variant/test_data.gdb/
